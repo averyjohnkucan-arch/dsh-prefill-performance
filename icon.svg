@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="dsh-pp-speed" x1="8" y1="22" x2="27" y2="13" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A63DA"/>
+      <stop offset=".58" stop-color="#618FF6"/>
+      <stop offset="1" stop-color="#4DCAC6"/>
+    </linearGradient>
+  </defs>
+  <path d="M9 25a10.65 10.65 0 1 1 18 0" stroke="url(#dsh-pp-speed)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m22.7 13.7-2.8 7.6a2.6 2.6 0 1 1-4.2-2.8l6.4-5.2c.3-.3.8 0 .6.4Z" fill="#587CE9"/>
+</svg>

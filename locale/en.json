@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prefill performance",
+    "description": "Shows estimated input speed (PP) beside output speed under the composer. In Detailed mode, select the gauge to see Prefill performance (PP) in Session statistics. The estimate excludes reported cache hits and includes first-token latency overhead. Uses local session events, with no extra model calls. Disabling restores the built-in gauge."
+  }
+}
